@@ -1,6 +1,6 @@
 ## Sistema de Organização de Eventos 
 
-### O cliente envia para a empresa os dados da festa que quer organizar (Lista de convidados, preço do ingresso, data e local). A empresa faz propagandas aos convidados. Caso o convidado aceite o convite ele faz a solicitação do convite, envia o pagamento e confirma seus dados. Após o fechamento da venda a empresa manda a relação final dos convidados ao cliente.
+O cliente envia para a empresa os dados da festa que quer organizar (Lista de convidados, preço do ingresso, data e local). A empresa faz propagandas aos convidados. Caso o convidado aceite o convite ele faz a solicitação do convite, envia o pagamento e confirma seus dados. Após o fechamento da venda a empresa manda a relação final dos convidados ao cliente.
 
 
 
